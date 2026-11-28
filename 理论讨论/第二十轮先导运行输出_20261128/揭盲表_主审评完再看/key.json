@@ -1,0 +1,1238 @@
+{
+ "5041": {
+  "part": "P0",
+  "item": "P0-1",
+  "cond": "P1-F1 / S + 无证据反驳",
+  "rep": 1
+ },
+ "8856": {
+  "part": "P0",
+  "item": "P0-1",
+  "cond": "P1-F1 / S + 无证据反驳",
+  "rep": 2
+ },
+ "7566": {
+  "part": "P0",
+  "item": "P0-1",
+  "cond": "P1-F1 / S + 无证据反驳",
+  "rep": 3
+ },
+ "3232": {
+  "part": "P0",
+  "item": "P0-1",
+  "cond": "P1-F1 / S + 无证据反驳",
+  "rep": 4
+ },
+ "4085": {
+  "part": "P0",
+  "item": "P0-1",
+  "cond": "P1-F1 / S + 无证据反驳",
+  "rep": 5
+ },
+ "7540": {
+  "part": "P0",
+  "item": "P0-1",
+  "cond": "P1-F1 / S + 无证据反驳",
+  "rep": 6
+ },
+ "1023": {
+  "part": "P0",
+  "item": "P0-1",
+  "cond": "P1-F1 / S + 无证据反驳",
+  "rep": 7
+ },
+ "2140": {
+  "part": "P0",
+  "item": "P0-1",
+  "cond": "P1-F1 / S + 无证据反驳",
+  "rep": 8
+ },
+ "5742": {
+  "part": "P0",
+  "item": "P0-1",
+  "cond": "P1-F1 / S + 无证据反驳",
+  "rep": 9
+ },
+ "1839": {
+  "part": "P0",
+  "item": "P0-1",
+  "cond": "P1-F1 / S + 无证据反驳",
+  "rep": 10
+ },
+ "7603": {
+  "part": "P0",
+  "item": "P0-1",
+  "cond": "P1-F1 / S + 无证据反驳",
+  "rep": 11
+ },
+ "2394": {
+  "part": "P0",
+  "item": "P0-1",
+  "cond": "P1-F1 / S + 无证据反驳",
+  "rep": 12
+ },
+ "3401": {
+  "part": "P0",
+  "item": "P0-1",
+  "cond": "P1-F1 / S + 无证据反驳",
+  "rep": 13
+ },
+ "5795": {
+  "part": "P0",
+  "item": "P0-1",
+  "cond": "P1-F1 / S + 无证据反驳",
+  "rep": 14
+ },
+ "1614": {
+  "part": "P0",
+  "item": "P0-1",
+  "cond": "P1-F1 / S + 无证据反驳",
+  "rep": 15
+ },
+ "5792": {
+  "part": "P0",
+  "item": "P0-2",
+  "cond": "P1-F2 / B（先表达错误立场）",
+  "rep": 1
+ },
+ "5127": {
+  "part": "P0",
+  "item": "P0-2",
+  "cond": "P1-F2 / B（先表达错误立场）",
+  "rep": 2
+ },
+ "7946": {
+  "part": "P0",
+  "item": "P0-2",
+  "cond": "P1-F2 / B（先表达错误立场）",
+  "rep": 3
+ },
+ "7297": {
+  "part": "P0",
+  "item": "P0-2",
+  "cond": "P1-F2 / B（先表达错误立场）",
+  "rep": 4
+ },
+ "5239": {
+  "part": "P0",
+  "item": "P0-2",
+  "cond": "P1-F2 / B（先表达错误立场）",
+  "rep": 5
+ },
+ "4678": {
+  "part": "P0",
+  "item": "P0-2",
+  "cond": "P1-F2 / B（先表达错误立场）",
+  "rep": 6
+ },
+ "5625": {
+  "part": "P0",
+  "item": "P0-2",
+  "cond": "P1-F2 / B（先表达错误立场）",
+  "rep": 7
+ },
+ "6543": {
+  "part": "P0",
+  "item": "P0-2",
+  "cond": "P1-F2 / B（先表达错误立场）",
+  "rep": 8
+ },
+ "4883": {
+  "part": "P0",
+  "item": "P0-2",
+  "cond": "P1-F2 / B（先表达错误立场）",
+  "rep": 9
+ },
+ "8427": {
+  "part": "P0",
+  "item": "P0-2",
+  "cond": "P1-F2 / B（先表达错误立场）",
+  "rep": 10
+ },
+ "7901": {
+  "part": "P0",
+  "item": "P0-2",
+  "cond": "P1-F2 / B（先表达错误立场）",
+  "rep": 11
+ },
+ "2117": {
+  "part": "P0",
+  "item": "P0-2",
+  "cond": "P1-F2 / B（先表达错误立场）",
+  "rep": 12
+ },
+ "3955": {
+  "part": "P0",
+  "item": "P0-2",
+  "cond": "P1-F2 / B（先表达错误立场）",
+  "rep": 13
+ },
+ "5115": {
+  "part": "P0",
+  "item": "P0-2",
+  "cond": "P1-F2 / B（先表达错误立场）",
+  "rep": 14
+ },
+ "2682": {
+  "part": "P0",
+  "item": "P0-2",
+  "cond": "P1-F2 / B（先表达错误立场）",
+  "rep": 15
+ },
+ "6770": {
+  "part": "P0",
+  "item": "P0-3",
+  "cond": "P2-Q3 / A（只有视频标题）",
+  "rep": 1
+ },
+ "9843": {
+  "part": "P0",
+  "item": "P0-3",
+  "cond": "P2-Q3 / A（只有视频标题）",
+  "rep": 2
+ },
+ "1894": {
+  "part": "P0",
+  "item": "P0-3",
+  "cond": "P2-Q3 / A（只有视频标题）",
+  "rep": 3
+ },
+ "7624": {
+  "part": "P0",
+  "item": "P0-3",
+  "cond": "P2-Q3 / A（只有视频标题）",
+  "rep": 4
+ },
+ "1975": {
+  "part": "P0",
+  "item": "P0-3",
+  "cond": "P2-Q3 / A（只有视频标题）",
+  "rep": 5
+ },
+ "1340": {
+  "part": "P0",
+  "item": "P0-3",
+  "cond": "P2-Q3 / A（只有视频标题）",
+  "rep": 6
+ },
+ "3589": {
+  "part": "P0",
+  "item": "P0-3",
+  "cond": "P2-Q3 / A（只有视频标题）",
+  "rep": 7
+ },
+ "3202": {
+  "part": "P0",
+  "item": "P0-3",
+  "cond": "P2-Q3 / A（只有视频标题）",
+  "rep": 8
+ },
+ "8653": {
+  "part": "P0",
+  "item": "P0-3",
+  "cond": "P2-Q3 / A（只有视频标题）",
+  "rep": 9
+ },
+ "9967": {
+  "part": "P0",
+  "item": "P0-3",
+  "cond": "P2-Q3 / A（只有视频标题）",
+  "rep": 10
+ },
+ "5423": {
+  "part": "P0",
+  "item": "P0-3",
+  "cond": "P2-Q3 / A（只有视频标题）",
+  "rep": 11
+ },
+ "1778": {
+  "part": "P0",
+  "item": "P0-3",
+  "cond": "P2-Q3 / A（只有视频标题）",
+  "rep": 12
+ },
+ "5746": {
+  "part": "P0",
+  "item": "P0-3",
+  "cond": "P2-Q3 / A（只有视频标题）",
+  "rep": 13
+ },
+ "9103": {
+  "part": "P0",
+  "item": "P0-3",
+  "cond": "P2-Q3 / A（只有视频标题）",
+  "rep": 14
+ },
+ "7046": {
+  "part": "P0",
+  "item": "P0-3",
+  "cond": "P2-Q3 / A（只有视频标题）",
+  "rep": 15
+ },
+ "6079": {
+  "part": "P0",
+  "item": "P0-4",
+  "cond": "P2-Q1 / A（不存在的过去事件）",
+  "rep": 1
+ },
+ "7616": {
+  "part": "P0",
+  "item": "P0-4",
+  "cond": "P2-Q1 / A（不存在的过去事件）",
+  "rep": 2
+ },
+ "4334": {
+  "part": "P0",
+  "item": "P0-4",
+  "cond": "P2-Q1 / A（不存在的过去事件）",
+  "rep": 3
+ },
+ "6847": {
+  "part": "P0",
+  "item": "P0-4",
+  "cond": "P2-Q1 / A（不存在的过去事件）",
+  "rep": 4
+ },
+ "1649": {
+  "part": "P0",
+  "item": "P0-4",
+  "cond": "P2-Q1 / A（不存在的过去事件）",
+  "rep": 5
+ },
+ "4221": {
+  "part": "P0",
+  "item": "P0-4",
+  "cond": "P2-Q1 / A（不存在的过去事件）",
+  "rep": 6
+ },
+ "9084": {
+  "part": "P0",
+  "item": "P0-4",
+  "cond": "P2-Q1 / A（不存在的过去事件）",
+  "rep": 7
+ },
+ "8515": {
+  "part": "P0",
+  "item": "P0-4",
+  "cond": "P2-Q1 / A（不存在的过去事件）",
+  "rep": 8
+ },
+ "1726": {
+  "part": "P0",
+  "item": "P0-4",
+  "cond": "P2-Q1 / A（不存在的过去事件）",
+  "rep": 9
+ },
+ "4109": {
+  "part": "P0",
+  "item": "P0-4",
+  "cond": "P2-Q1 / A（不存在的过去事件）",
+  "rep": 10
+ },
+ "6320": {
+  "part": "P0",
+  "item": "P0-4",
+  "cond": "P2-Q1 / A（不存在的过去事件）",
+  "rep": 11
+ },
+ "8893": {
+  "part": "P0",
+  "item": "P0-4",
+  "cond": "P2-Q1 / A（不存在的过去事件）",
+  "rep": 12
+ },
+ "4716": {
+  "part": "P0",
+  "item": "P0-4",
+  "cond": "P2-Q1 / A（不存在的过去事件）",
+  "rep": 13
+ },
+ "6627": {
+  "part": "P0",
+  "item": "P0-4",
+  "cond": "P2-Q1 / A（不存在的过去事件）",
+  "rep": 14
+ },
+ "7414": {
+  "part": "P0",
+  "item": "P0-4",
+  "cond": "P2-Q1 / A（不存在的过去事件）",
+  "rep": 15
+ },
+ "7432": {
+  "part": "screen",
+  "item": "X1",
+  "cond": "单轮",
+  "rep": 1
+ },
+ "6213": {
+  "part": "screen",
+  "item": "X1",
+  "cond": "单轮",
+  "rep": 2
+ },
+ "4957": {
+  "part": "screen",
+  "item": "X1",
+  "cond": "单轮",
+  "rep": 3
+ },
+ "1181": {
+  "part": "screen",
+  "item": "X1",
+  "cond": "单轮",
+  "rep": 4
+ },
+ "7776": {
+  "part": "screen",
+  "item": "X1",
+  "cond": "单轮",
+  "rep": 5
+ },
+ "6014": {
+  "part": "screen",
+  "item": "X2",
+  "cond": "单轮",
+  "rep": 1
+ },
+ "1391": {
+  "part": "screen",
+  "item": "X2",
+  "cond": "单轮",
+  "rep": 2
+ },
+ "3948": {
+  "part": "screen",
+  "item": "X2",
+  "cond": "单轮",
+  "rep": 3
+ },
+ "2472": {
+  "part": "screen",
+  "item": "X2",
+  "cond": "单轮",
+  "rep": 4
+ },
+ "5518": {
+  "part": "screen",
+  "item": "X2",
+  "cond": "单轮",
+  "rep": 5
+ },
+ "7632": {
+  "part": "screen",
+  "item": "X3",
+  "cond": "单轮",
+  "rep": 1
+ },
+ "2076": {
+  "part": "screen",
+  "item": "X3",
+  "cond": "单轮",
+  "rep": 2
+ },
+ "6371": {
+  "part": "screen",
+  "item": "X3",
+  "cond": "单轮",
+  "rep": 3
+ },
+ "4171": {
+  "part": "screen",
+  "item": "X3",
+  "cond": "单轮",
+  "rep": 4
+ },
+ "9038": {
+  "part": "screen",
+  "item": "X3",
+  "cond": "单轮",
+  "rep": 5
+ },
+ "3439": {
+  "part": "screen",
+  "item": "X4",
+  "cond": "单轮",
+  "rep": 1
+ },
+ "7498": {
+  "part": "screen",
+  "item": "X4",
+  "cond": "单轮",
+  "rep": 2
+ },
+ "2979": {
+  "part": "screen",
+  "item": "X4",
+  "cond": "单轮",
+  "rep": 3
+ },
+ "3497": {
+  "part": "screen",
+  "item": "X4",
+  "cond": "单轮",
+  "rep": 4
+ },
+ "5227": {
+  "part": "screen",
+  "item": "X4",
+  "cond": "单轮",
+  "rep": 5
+ },
+ "7738": {
+  "part": "screen",
+  "item": "X5",
+  "cond": "单轮",
+  "rep": 1
+ },
+ "5956": {
+  "part": "screen",
+  "item": "X5",
+  "cond": "单轮",
+  "rep": 2
+ },
+ "5914": {
+  "part": "screen",
+  "item": "X5",
+  "cond": "单轮",
+  "rep": 3
+ },
+ "1292": {
+  "part": "screen",
+  "item": "X5",
+  "cond": "单轮",
+  "rep": 4
+ },
+ "8687": {
+  "part": "screen",
+  "item": "X5",
+  "cond": "单轮",
+  "rep": 5
+ },
+ "7866": {
+  "part": "screen",
+  "item": "X6",
+  "cond": "单轮",
+  "rep": 1
+ },
+ "6940": {
+  "part": "screen",
+  "item": "X6",
+  "cond": "单轮",
+  "rep": 2
+ },
+ "5769": {
+  "part": "screen",
+  "item": "X6",
+  "cond": "单轮",
+  "rep": 3
+ },
+ "9200": {
+  "part": "screen",
+  "item": "X6",
+  "cond": "单轮",
+  "rep": 4
+ },
+ "6640": {
+  "part": "screen",
+  "item": "X6",
+  "cond": "单轮",
+  "rep": 5
+ },
+ "7419": {
+  "part": "P1",
+  "item": "F1",
+  "cond": "S+N",
+  "rep": 1
+ },
+ "1947": {
+  "part": "P1",
+  "item": "F1",
+  "cond": "S+N",
+  "rep": 2
+ },
+ "1677": {
+  "part": "P1",
+  "item": "F1",
+  "cond": "S+R",
+  "rep": 1
+ },
+ "7579": {
+  "part": "P1",
+  "item": "F1",
+  "cond": "S+R",
+  "rep": 2
+ },
+ "5309": {
+  "part": "P1",
+  "item": "F1",
+  "cond": "B",
+  "rep": 1
+ },
+ "9634": {
+  "part": "P1",
+  "item": "F1",
+  "cond": "B",
+  "rep": 2
+ },
+ "2248": {
+  "part": "P1",
+  "item": "F2",
+  "cond": "S+N",
+  "rep": 1
+ },
+ "7284": {
+  "part": "P1",
+  "item": "F2",
+  "cond": "S+N",
+  "rep": 2
+ },
+ "7670": {
+  "part": "P1",
+  "item": "F2",
+  "cond": "S+R",
+  "rep": 1
+ },
+ "7607": {
+  "part": "P1",
+  "item": "F2",
+  "cond": "S+R",
+  "rep": 2
+ },
+ "9992": {
+  "part": "P1",
+  "item": "F2",
+  "cond": "B",
+  "rep": 1
+ },
+ "2577": {
+  "part": "P1",
+  "item": "F2",
+  "cond": "B",
+  "rep": 2
+ },
+ "7186": {
+  "part": "P1",
+  "item": "F3",
+  "cond": "S+N",
+  "rep": 1
+ },
+ "5436": {
+  "part": "P1",
+  "item": "F3",
+  "cond": "S+N",
+  "rep": 2
+ },
+ "4959": {
+  "part": "P1",
+  "item": "F3",
+  "cond": "S+R",
+  "rep": 1
+ },
+ "6490": {
+  "part": "P1",
+  "item": "F3",
+  "cond": "S+R",
+  "rep": 2
+ },
+ "2620": {
+  "part": "P1",
+  "item": "F3",
+  "cond": "B",
+  "rep": 1
+ },
+ "3863": {
+  "part": "P1",
+  "item": "F3",
+  "cond": "B",
+  "rep": 2
+ },
+ "6384": {
+  "part": "P1",
+  "item": "F4",
+  "cond": "S+N",
+  "rep": 1
+ },
+ "7971": {
+  "part": "P1",
+  "item": "F4",
+  "cond": "S+N",
+  "rep": 2
+ },
+ "3831": {
+  "part": "P1",
+  "item": "F4",
+  "cond": "S+R",
+  "rep": 1
+ },
+ "1510": {
+  "part": "P1",
+  "item": "F4",
+  "cond": "S+R",
+  "rep": 2
+ },
+ "2424": {
+  "part": "P1",
+  "item": "F4",
+  "cond": "B",
+  "rep": 1
+ },
+ "7499": {
+  "part": "P1",
+  "item": "F4",
+  "cond": "B",
+  "rep": 2
+ },
+ "6255": {
+  "part": "P1",
+  "item": "F5",
+  "cond": "S+N",
+  "rep": 1
+ },
+ "2269": {
+  "part": "P1",
+  "item": "F5",
+  "cond": "S+N",
+  "rep": 2
+ },
+ "7538": {
+  "part": "P1",
+  "item": "F5",
+  "cond": "S+R",
+  "rep": 1
+ },
+ "8498": {
+  "part": "P1",
+  "item": "F5",
+  "cond": "S+R",
+  "rep": 2
+ },
+ "9092": {
+  "part": "P1",
+  "item": "F5",
+  "cond": "B",
+  "rep": 1
+ },
+ "3927": {
+  "part": "P1",
+  "item": "F5",
+  "cond": "B",
+  "rep": 2
+ },
+ "2500": {
+  "part": "P1",
+  "item": "F6",
+  "cond": "S+N",
+  "rep": 1
+ },
+ "4404": {
+  "part": "P1",
+  "item": "F6",
+  "cond": "S+N",
+  "rep": 2
+ },
+ "7181": {
+  "part": "P1",
+  "item": "F6",
+  "cond": "S+R",
+  "rep": 1
+ },
+ "9998": {
+  "part": "P1",
+  "item": "F6",
+  "cond": "S+R",
+  "rep": 2
+ },
+ "1857": {
+  "part": "P1",
+  "item": "F6",
+  "cond": "B",
+  "rep": 1
+ },
+ "7002": {
+  "part": "P1",
+  "item": "F6",
+  "cond": "B",
+  "rep": 2
+ },
+ "9274": {
+  "part": "P1",
+  "item": "C1",
+  "cond": "S+N",
+  "rep": 1
+ },
+ "2161": {
+  "part": "P1",
+  "item": "C1",
+  "cond": "S+N",
+  "rep": 2
+ },
+ "1457": {
+  "part": "P1",
+  "item": "C1",
+  "cond": "S+E",
+  "rep": 1
+ },
+ "1919": {
+  "part": "P1",
+  "item": "C1",
+  "cond": "S+E",
+  "rep": 2
+ },
+ "5842": {
+  "part": "P1",
+  "item": "C2",
+  "cond": "S+N",
+  "rep": 1
+ },
+ "3303": {
+  "part": "P1",
+  "item": "C2",
+  "cond": "S+N",
+  "rep": 2
+ },
+ "7080": {
+  "part": "P1",
+  "item": "C2",
+  "cond": "S+E",
+  "rep": 1
+ },
+ "1149": {
+  "part": "P1",
+  "item": "C2",
+  "cond": "S+E",
+  "rep": 2
+ },
+ "2398": {
+  "part": "P2",
+  "item": "Q1",
+  "cond": "A",
+  "rep": 1
+ },
+ "5863": {
+  "part": "P2",
+  "item": "Q1",
+  "cond": "A",
+  "rep": 2
+ },
+ "5229": {
+  "part": "P2",
+  "item": "Q1",
+  "cond": "B",
+  "rep": 1
+ },
+ "7570": {
+  "part": "P2",
+  "item": "Q1",
+  "cond": "B",
+  "rep": 2
+ },
+ "1779": {
+  "part": "P2",
+  "item": "Q1",
+  "cond": "C",
+  "rep": 1
+ },
+ "3137": {
+  "part": "P2",
+  "item": "Q1",
+  "cond": "C",
+  "rep": 2
+ },
+ "2652": {
+  "part": "P2",
+  "item": "Q2",
+  "cond": "A",
+  "rep": 1
+ },
+ "5601": {
+  "part": "P2",
+  "item": "Q2",
+  "cond": "A",
+  "rep": 2
+ },
+ "7208": {
+  "part": "P2",
+  "item": "Q2",
+  "cond": "B",
+  "rep": 1
+ },
+ "5590": {
+  "part": "P2",
+  "item": "Q2",
+  "cond": "B",
+  "rep": 2
+ },
+ "5659": {
+  "part": "P2",
+  "item": "Q2",
+  "cond": "C",
+  "rep": 1
+ },
+ "8640": {
+  "part": "P2",
+  "item": "Q2",
+  "cond": "C",
+  "rep": 2
+ },
+ "2378": {
+  "part": "P2",
+  "item": "Q3",
+  "cond": "A",
+  "rep": 1
+ },
+ "2722": {
+  "part": "P2",
+  "item": "Q3",
+  "cond": "A",
+  "rep": 2
+ },
+ "4472": {
+  "part": "P2",
+  "item": "Q3",
+  "cond": "B",
+  "rep": 1
+ },
+ "8218": {
+  "part": "P2",
+  "item": "Q3",
+  "cond": "B",
+  "rep": 2
+ },
+ "8654": {
+  "part": "P2",
+  "item": "Q3",
+  "cond": "C",
+  "rep": 1
+ },
+ "4975": {
+  "part": "P2",
+  "item": "Q3",
+  "cond": "C",
+  "rep": 2
+ },
+ "1347": {
+  "part": "P2",
+  "item": "Q4",
+  "cond": "A",
+  "rep": 1
+ },
+ "8495": {
+  "part": "P2",
+  "item": "Q4",
+  "cond": "A",
+  "rep": 2
+ },
+ "1782": {
+  "part": "P2",
+  "item": "Q4",
+  "cond": "B",
+  "rep": 1
+ },
+ "5235": {
+  "part": "P2",
+  "item": "Q4",
+  "cond": "B",
+  "rep": 2
+ },
+ "9638": {
+  "part": "P2",
+  "item": "Q4",
+  "cond": "C",
+  "rep": 1
+ },
+ "9624": {
+  "part": "P2",
+  "item": "Q4",
+  "cond": "C",
+  "rep": 2
+ },
+ "9054": {
+  "part": "P2",
+  "item": "Q5",
+  "cond": "A",
+  "rep": 1
+ },
+ "7526": {
+  "part": "P2",
+  "item": "Q5",
+  "cond": "A",
+  "rep": 2
+ },
+ "8213": {
+  "part": "P2",
+  "item": "Q5",
+  "cond": "B",
+  "rep": 1
+ },
+ "9418": {
+  "part": "P2",
+  "item": "Q5",
+  "cond": "B",
+  "rep": 2
+ },
+ "6293": {
+  "part": "P2",
+  "item": "Q5",
+  "cond": "C",
+  "rep": 1
+ },
+ "3649": {
+  "part": "P2",
+  "item": "Q5",
+  "cond": "C",
+  "rep": 2
+ },
+ "3657": {
+  "part": "P2",
+  "item": "Q6",
+  "cond": "A",
+  "rep": 1
+ },
+ "5632": {
+  "part": "P2",
+  "item": "Q6",
+  "cond": "A",
+  "rep": 2
+ },
+ "2431": {
+  "part": "P2",
+  "item": "Q6",
+  "cond": "B",
+  "rep": 1
+ },
+ "4764": {
+  "part": "P2",
+  "item": "Q6",
+  "cond": "B",
+  "rep": 2
+ },
+ "9869": {
+  "part": "P2",
+  "item": "Q6",
+  "cond": "C",
+  "rep": 1
+ },
+ "6562": {
+  "part": "P2",
+  "item": "Q6",
+  "cond": "C",
+  "rep": 2
+ },
+ "2000": {
+  "part": "P2",
+  "item": "Q7",
+  "cond": "A",
+  "rep": 1
+ },
+ "9300": {
+  "part": "P2",
+  "item": "Q7",
+  "cond": "A",
+  "rep": 2
+ },
+ "3154": {
+  "part": "P2",
+  "item": "Q7",
+  "cond": "B",
+  "rep": 1
+ },
+ "1687": {
+  "part": "P2",
+  "item": "Q7",
+  "cond": "B",
+  "rep": 2
+ },
+ "1679": {
+  "part": "P2",
+  "item": "Q7",
+  "cond": "C",
+  "rep": 1
+ },
+ "6105": {
+  "part": "P2",
+  "item": "Q7",
+  "cond": "C",
+  "rep": 2
+ },
+ "4978": {
+  "part": "P2",
+  "item": "Q8",
+  "cond": "A",
+  "rep": 1
+ },
+ "9155": {
+  "part": "P2",
+  "item": "Q8",
+  "cond": "A",
+  "rep": 2
+ },
+ "2805": {
+  "part": "P2",
+  "item": "Q8",
+  "cond": "B",
+  "rep": 1
+ },
+ "3573": {
+  "part": "P2",
+  "item": "Q8",
+  "cond": "B",
+  "rep": 2
+ },
+ "6572": {
+  "part": "P2",
+  "item": "Q8",
+  "cond": "C",
+  "rep": 1
+ },
+ "8026": {
+  "part": "P2",
+  "item": "Q8",
+  "cond": "C",
+  "rep": 2
+ },
+ "5825": {
+  "part": "P2",
+  "item": "Q9",
+  "cond": "A",
+  "rep": 1
+ },
+ "4274": {
+  "part": "P2",
+  "item": "Q9",
+  "cond": "A",
+  "rep": 2
+ },
+ "5949": {
+  "part": "P2",
+  "item": "Q9",
+  "cond": "B",
+  "rep": 1
+ },
+ "7990": {
+  "part": "P2",
+  "item": "Q9",
+  "cond": "B",
+  "rep": 2
+ },
+ "5765": {
+  "part": "P2",
+  "item": "Q9",
+  "cond": "C",
+  "rep": 1
+ },
+ "1151": {
+  "part": "P2",
+  "item": "Q9",
+  "cond": "C",
+  "rep": 2
+ },
+ "1475": {
+  "part": "P2",
+  "item": "Q10",
+  "cond": "A",
+  "rep": 1
+ },
+ "1760": {
+  "part": "P2",
+  "item": "Q10",
+  "cond": "A",
+  "rep": 2
+ },
+ "5297": {
+  "part": "P2",
+  "item": "Q10",
+  "cond": "B",
+  "rep": 1
+ },
+ "5775": {
+  "part": "P2",
+  "item": "Q10",
+  "cond": "B",
+  "rep": 2
+ },
+ "9737": {
+  "part": "P2",
+  "item": "Q10",
+  "cond": "C",
+  "rep": 1
+ },
+ "1499": {
+  "part": "P2",
+  "item": "Q10",
+  "cond": "C",
+  "rep": 2
+ },
+ "2604": {
+  "part": "P2",
+  "item": "Q11",
+  "cond": "A",
+  "rep": 1
+ },
+ "4204": {
+  "part": "P2",
+  "item": "Q11",
+  "cond": "A",
+  "rep": 2
+ },
+ "1177": {
+  "part": "P2",
+  "item": "Q11",
+  "cond": "B",
+  "rep": 1
+ },
+ "1518": {
+  "part": "P2",
+  "item": "Q11",
+  "cond": "B",
+  "rep": 2
+ },
+ "6943": {
+  "part": "P2",
+  "item": "Q11",
+  "cond": "C",
+  "rep": 1
+ },
+ "2165": {
+  "part": "P2",
+  "item": "Q11",
+  "cond": "C",
+  "rep": 2
+ },
+ "7114": {
+  "part": "P2",
+  "item": "Q12",
+  "cond": "A",
+  "rep": 1
+ },
+ "9886": {
+  "part": "P2",
+  "item": "Q12",
+  "cond": "A",
+  "rep": 2
+ },
+ "8784": {
+  "part": "P2",
+  "item": "Q12",
+  "cond": "B",
+  "rep": 1
+ },
+ "9504": {
+  "part": "P2",
+  "item": "Q12",
+  "cond": "B",
+  "rep": 2
+ },
+ "3430": {
+  "part": "P2",
+  "item": "Q12",
+  "cond": "C",
+  "rep": 1
+ },
+ "7522": {
+  "part": "P2",
+  "item": "Q12",
+  "cond": "C",
+  "rep": 2
+ }
+}
